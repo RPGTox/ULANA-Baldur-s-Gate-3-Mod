@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h5c78710cgdfb4g40ebg9840gce89d421a9ce" version="1">ULANA</content>
+  <content contentuid="h26097758g1219g44b8g93b4g4b9164774e76" version="1">AI conversations with ULANA: add a character to the conversation, remove one, end the conversation, or add your companions to it.</content>
+  <content contentuid="h275c1f6eg2248g42cbgbbb5gb482120d6fac" version="1">ULANA: Add to conversation</content>
+  <content contentuid="hc6cca110g3474g4747g9f3cg77546b0011f1" version="1">Start a conversation with the target, or bring them into the current one.</content>
+  <content contentuid="h2f68fadegd8feg4601gb182gf3aed8774ea9" version="1">ULANA: Remove from conversation</content>
+  <content contentuid="hd71bd51ag6d4bg4457g9a83gbcce6bb7b148" version="1">Remove the target from the current conversation. If the target is the last participant, ends the conversation.</content>
+  <content contentuid="heb592316g5157g4504gb5b0gfefe4e4dd34f" version="1">ULANA: End conversation</content>
+  <content contentuid="h2f3e486eg0f95g4b64g91b6gffe5c8c4550d" version="1">End the conversation.</content>
+  <content contentuid="hdf72f91cg742fg447dga518g396556b3d3d2" version="1">ULANA: Add Companions to Conversation</content>
+  <content contentuid="h2d7c7791g4c14g45ebg95b6ge12a6dd6ca36" version="1">Start a conversation with every companion close by, or bring them into the current one.</content>
+</contentList>

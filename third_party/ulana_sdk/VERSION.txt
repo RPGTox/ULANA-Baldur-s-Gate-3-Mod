@@ -1,0 +1,4 @@
+ULANA Lua SDK (MIT, see LICENSE)
+Source: ULANA repository, sdk/lua (and sdk/LICENSE)
+Protocol major: 1
+Copied unchanged. The build copies ulana.lua into the mod as link/ulana.lua.

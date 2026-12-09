@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="328"/>
+    <region id="IconUVList">
+        <node id="root">
+            <children>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ULANA_Generic"/>
+                    <attribute id="U1" type="float" value="0.00195312"/>
+                    <attribute id="U2" type="float" value="0.24804688"/>
+                    <attribute id="V1" type="float" value="0.00195312"/>
+                    <attribute id="V2" type="float" value="0.24804688"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ULANA_Add"/>
+                    <attribute id="U1" type="float" value="0.25195312"/>
+                    <attribute id="U2" type="float" value="0.49804688"/>
+                    <attribute id="V1" type="float" value="0.00195312"/>
+                    <attribute id="V2" type="float" value="0.24804688"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ULANA_Remove"/>
+                    <attribute id="U1" type="float" value="0.50195312"/>
+                    <attribute id="U2" type="float" value="0.74804688"/>
+                    <attribute id="V1" type="float" value="0.00195312"/>
+                    <attribute id="V2" type="float" value="0.24804688"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ULANA_End"/>
+                    <attribute id="U1" type="float" value="0.75195312"/>
+                    <attribute id="U2" type="float" value="0.99804688"/>
+                    <attribute id="V1" type="float" value="0.00195312"/>
+                    <attribute id="V2" type="float" value="0.24804688"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="ULANA_All"/>
+                    <attribute id="U1" type="float" value="0.00195312"/>
+                    <attribute id="U2" type="float" value="0.24804688"/>
+                    <attribute id="V1" type="float" value="0.25195312"/>
+                    <attribute id="V2" type="float" value="0.49804688"/>
+                </node>
+            </children>
+        </node>
+    </region>
+    <region id="TextureAtlasInfo">
+        <node id="root">
+            <children>
+                <node id="TextureAtlasIconSize">
+                    <attribute id="Height" type="int32" value="64"/>
+                    <attribute id="Width" type="int32" value="64"/>
+                </node>
+                <node id="TextureAtlasPath">
+                    <attribute id="Path" type="string" value="Assets/Textures/Icons/ULANA_BG3_Icons.dds"/>
+                    <attribute id="UUID" type="FixedString" value="3f1c2a9e-7b4d-4e61-9a85-0d2c6b7e51a4"/>
+                </node>
+                <node id="TextureAtlasTextureSize">
+                    <attribute id="Height" type="int32" value="256"/>
+                    <attribute id="Width" type="int32" value="256"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
